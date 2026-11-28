@@ -1,6 +1,6 @@
 # Olá, eu sou o Marcos André! 👋
 
-### 🎓 Estudante de Engenharia da Computação @ UEMA (4º Período)
+### 🎓 Estudante de Engenharia da Computação @ UEMA (5º Período)
 
 Bem-vindo ao meu perfil! Sou apaixonado por tecnologia e atualmente estou focado em aprofundar meus conhecimentos em desenvolvimento de software, design e ciência de dados.
 
