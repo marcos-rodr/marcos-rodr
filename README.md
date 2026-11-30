@@ -1,4 +1,4 @@
-# Olá, eu sou o Marcos André! 👋
+# Olá, eu sou o Marcos André! 
 
 ### 🎓 Estudante de Engenharia da Computação  UEMA (5º Período)
 
