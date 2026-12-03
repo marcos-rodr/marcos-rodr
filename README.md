@@ -1,23 +1,23 @@
 # Olá, eu sou o Marcos André! 
 
-### 🎓 Estudante de Engenharia da Computação  UEMA (5º Período)
+###  Estudante de Engenharia da Computação  UEMA (5º Período)
 
 Bem-vindo ao meu perfil! Sou apaixonado por tecnologia e atualmente estou focado em aprofundar meus conhecimentos em desenvolvimento de software e ciência de dados.
 
 ---
 
-## 🚀 Sobre mim
+##  Sobre mim
 
-- 📍 Localizado em: São Luís, MA.
-- 📚 Atualmente cursando o 5º período na **Universidade Estadual do Maranhão**.
-- 📊 No momento, estou mergulhado em **Análise de Dados com Python**, explorando bibliotecas como Pandas, NumPy e Matplotlib.
-- 🌱 Aprendendo **Java** para expandir meu leque em Programação Orientada a Objetos.
-- 🌐 Expandindo conhecimentos em **Desenvolvimento Web Front-end** (HTML, CSS e JavaScript).
-- ⌨️ Tenho uma base sólida em **C**, linguagem que utilizo bastante na graduação para entender a base da computação.
+-  Localizado em: São Luís, MA.
+-  Atualmente cursando o 5º período na **Universidade Estadual do Maranhão**.
+-  No momento, estou mergulhado em **Análise de Dados com Python**, explorando bibliotecas como Pandas, NumPy e Matplotlib.
+-  Aprendendo **Java** para expandir meu leque em Programação Orientada a Objetos.
+-  Expandindo conhecimentos em **Desenvolvimento Web Front-end** (HTML, CSS e JavaScript).
+-  Tenho uma base sólida em **C**, linguagem que utilizo bastante na graduação para entender a base da computação.
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+##  Tecnologias e Ferramentas
 
 ### Linguagens de Programação
 ### Linguagens de Programação e Web
@@ -34,12 +34,12 @@ Bem-vindo ao meu perfil! Sou apaixonado por tecnologia e atualmente estou focado
 
 ---
 
-## 📫 Como me encontrar
+##  Como me encontrar
 
 - **LinkedIn:** (https://www.linkedin.com/in/marcos-a-12535939a/)
 - **E-mail:** (marcosrodr.al@gmail.com)
 
 ---
 <p align="center">
-  "Conhecimento é poder." 💻
+  "Conhecimento é poder." 
 </p>
