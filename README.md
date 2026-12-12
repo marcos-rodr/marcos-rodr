@@ -8,7 +8,7 @@ Bem-vindo ao meu perfil! Sou apaixonado por tecnologia e atualmente estou focado
 
 ##  Sobre mim
 
--  Localizado em: São Luís, MA.
+-  Localizado em: São Luís, MA
 -  Atualmente cursando o 5º período na **Universidade Estadual do Maranhão**.
 -  No momento, estou mergulhado em **Análise de Dados com Python**, explorando bibliotecas como Pandas, NumPy e Matplotlib.
 -  Aprendendo **Java** para expandir meu leque em Programação Orientada a Objetos.
