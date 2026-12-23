@@ -43,6 +43,17 @@ Olá, eu sou o **Marcos André**. Sou estudante de **Engenharia da Computação*
 - **Hardware e Simulação:** prototipação e validação de circuitos digitais e eletrônica no **Tinkercad** antes da implementação física ou simulação web.
 - **Design e Idiomas:** atenção à interface e identidade visual com **Web Design** (**Adobe Photoshop** e **Adobe Illustrator**), além de **Inglês Intermediário** para leitura técnica e documentação.
 
+### Estatísticas
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=marcos-rodr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcos-rodr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&locale=pt-br" alt="Linguagens mais usadas" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=marcos-rodr&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&locale=pt_BR" alt="Sequência de contribuições" />
+</div>
+
 ---
 
 <div align="center">
