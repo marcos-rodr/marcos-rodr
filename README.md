@@ -1,4 +1,4 @@
-<!-- Banner Animado -->
+
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=180&section=header&text=Marcos%20Andr%C3%A9&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Dev%20%26%20Web%20Design&descAlignY=58&descSize=16" alt="Banner Marcos André" />
 </div>
