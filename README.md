@@ -22,23 +22,23 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+##  Sobre mim
 
 Sou estudante de **Engenharia da Computação** na **Universidade Estadual do Maranhão (UEMA)** (6º período), apaixonado por tecnologia e pela interseção entre **software, hardware e design**.
 
-- 🔭 Focado em **Desenvolvimento de Software**, **Ciência e Análise de Dados** e **Antenas / Sistemas Digitais**.
-- 📊 Explorando **Análise de Dados com Python** (*Pandas*, *NumPy* e *Matplotlib*) e APIs com **FastAPI**.
-- 🌐 Desenvolvendo projetos web com **TypeScript**, **JavaScript**, **HTML5** e **CSS3**.
-- ⚙️ Base sólida em **C** (fundamentos da computação) e evoluindo em **Java** (POO).
-- 🔌 Experiência com prototipação e simulação de circuitos eletrônicos no **Tinkercad**.
-- 🎨 Atuação com **Web Design**, criação visual e interfaces usando **Adobe Photoshop** e **Adobe Illustrator**.
-- 🌎 **Inglês Intermediário** (leitura técnica, documentação e comunicação).
+-  Focado em **Desenvolvimento de Software**, **Ciência e Análise de Dados** e **Antenas / Sistemas Digitais**.
+-  Explorando **Análise de Dados com Python** (*Pandas*, *NumPy* e *Matplotlib*) e APIs com **FastAPI**.
+-  Desenvolvendo projetos web com **TypeScript**, **JavaScript**, **HTML5** e **CSS3**.
+-  Base sólida em **C** (fundamentos da computação) e evoluindo em **Java** (POO).
+-  Experiência com prototipação e simulação de circuitos eletrônicos no **Tinkercad**.
+-  Atuação com **Web Design**, criação visual e interfaces usando **Adobe Photoshop** e **Adobe Illustrator**.
+-  **Inglês Intermediário** (leitura técnica, documentação e comunicação).
 
 ---
 
-## 🛠️ Tecnologias, Ferramentas & Idiomas
+##  Tecnologias, Ferramentas & Idiomas
 
-### 💻 Linguagens & Desenvolvimento Web
+###  Linguagens & Desenvolvimento Web
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -48,23 +48,23 @@ Sou estudante de **Engenharia da Computação** na **Universidade Estadual do Ma
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### 📊 Ciência & Análise de Dados
+###  Ciência & Análise de Dados
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
-### 🎨 Web Design & Simulação Eletrônica
+###  Web Design & Simulação Eletrônica
 ![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
 ![Tinkercad](https://img.shields.io/badge/Tinkercad-FF6F00?style=for-the-badge&logo=autodesk&logoColor=white)
 
-### 🌐 Idiomas
+###  Idiomas
 ![Português](https://img.shields.io/badge/Portugu%C3%AAs-Nativo-10B981?style=for-the-badge)
 ![Inglês](https://img.shields.io/badge/Ingl%C3%AAs-Intermedi%C3%A1rio-0EA5E9?style=for-the-badge)
 
 ---
 
-## 🚀 Projetos em Destaque
+##  Projetos em Destaque
 
 | Projeto | Descrição | Principais Tecnologias |
 | :--- | :--- | :--- |
@@ -77,7 +77,7 @@ Sou estudante de **Engenharia da Computação** na **Universidade Estadual do Ma
 
 ---
 
-## 📈 Estatísticas no GitHub
+##  Estatísticas no GitHub
 
 <div align="center">
   <img height="175em" src="https://github-readme-stats.vercel.app/api?username=marcos-rodr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&locale=pt-br" alt="GitHub Stats" />
@@ -90,7 +90,7 @@ Sou estudante de **Engenharia da Computação** na **Universidade Estadual do Ma
 
 ---
 
-## 📫 Como me encontrar
+##  Como me encontrar
 
 <div align="center">
   <a href="https://www.linkedin.com/in/marcos-a-12535939a/" target="_blank">
