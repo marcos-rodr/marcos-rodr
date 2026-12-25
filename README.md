@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:1e293b&height=150&section=header&text=Marcos%20Andr%C3%A9&fontSize=44&fontColor=f8fafc&fontAlign=75&fontAlignY=52&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%E2%80%A2%20UEMA&descAlign=75&descAlignY=74&descSize=15" alt="Marcos André" />
+  <img width="100%" src="./banner.jpg" alt="Marcos Rodrigues" />
 </div>
 
 <div align="center">
