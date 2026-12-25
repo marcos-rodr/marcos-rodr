@@ -1,5 +1,5 @@
-<div align="center">
-  <img width="100%" src="./banner.jpg" alt="Marcos Rodrigues" />
+<div align="center"><img width="1200" height="300" alt="banner" src="https://github.com/user-attachments/assets/d3f0a306-3b75-45ea-ac4b-991de75e1e6a" />
+
 </div>
 
 <div align="center">
